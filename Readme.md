@@ -41,7 +41,7 @@ Task 34.
 ## Part 2 - Connecting the React Frontend
 
 - installed axios
-- made src/api.js with all the functions to call the backend (getTasks,
+- made src/api.js with the functions to call the backend (getTasks,
   createTask, updateTask, updateStatus, deleteTask)
 - App.jsx uses these to load the task list on page load, add a task, edit
   a task, mark it complete/incomplete, delete it, and search
